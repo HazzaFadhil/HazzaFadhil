@@ -9,7 +9,7 @@
 🌱 &nbsp;I'm on track for learning more about Web Development, Systems Design, and Mobile Development.\
 ✍️ &nbsp;In my free time, I pursue Blog Writing as hobbies.\
 💬 &nbsp;Feel free to reach out to me for some interesting discussion.\
-✉️ &nbsp;You can shoot me an email at dhilhazza@gmail.com ! I'll try to respond as soon as I can.\
+✉️ &nbsp;You can shoot me an email at dhilhazza@gmail.com ! I'll try to respond as soon as I can.
 
 ### 🛠 &nbsp;Tech Stack
 
