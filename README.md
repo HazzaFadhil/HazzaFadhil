@@ -1,4 +1,4 @@
-<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm Fadhil Hazza</h2>
+<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='50' align="left"/><h2>Hey there! I'm Fadhil Hazza</h2>
 
 <!-- ## 👋 &nbsp;Hey there! I'm Aditya -->
 
@@ -7,7 +7,7 @@
 💡 &nbsp;I like to explore new technologies and develop software solutions.\
 🎓 &nbsp;I'm currently studying Informatics at Horizon University.\
 🌱 &nbsp;I'm on track for learning more about Web Development, Systems Design, and Mobile Development.\
-✍️ &nbsp;In my free time, I pursue Blog Writing as hobbies.\
+✍️ &nbsp;In my free time, I pursue Writing as hobbies.\
 💬 &nbsp;Feel free to reach out to me for some interesting discussion.\
 ✉️ &nbsp;You can shoot me an email at dhilhazza@gmail.com ! I'll try to respond as soon as I can.
 
