@@ -1,6 +1,6 @@
 <img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='50' align="left"/><h2>Hey there! I'm Fadhil Hazza</h2>
 
-<!-- ## 👋 &nbsp;Hey there! I'm Aditya -->
+## 👋 &nbsp;Hey there! I'm Hazza
 
 ### 👨🏻‍💻 &nbsp;About Me
 
